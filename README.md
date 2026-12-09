@@ -7,7 +7,7 @@
   <a href="https://clavys.org/app/">Open the vault</a> ·
   <a href="https://clavys.org/docs/">Docs</a> ·
   <a href="https://clavys.org/exposure/">Exposure check</a> ·
-  <a href="https://x.com/clavysvault">X</a>
+  <a href="https://x.com/clavyschain">X</a>
 </p>
 
 ---
