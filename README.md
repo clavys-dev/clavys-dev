@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.jpg" alt="Clavys: locked before the clock runs out"></p>
+<p align="center"><img src="assets/clavys-banner.jpg" alt="Clavys: locked before the clock runs out"></p>
 
 <h3 align="center">A post-quantum vault on Robinhood Chain, with a public alarm that goes off the day quantum computers break ECDSA.</h3>
 
