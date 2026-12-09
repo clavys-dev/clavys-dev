@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.jpg" alt="Clavys: a post-quantum vault with a Q-Day alarm"></p>
+<p align="center"><img src="assets/banner.jpg" alt="Clavys: locked before the clock runs out"></p>
 
 <h3 align="center">A post-quantum vault on Robinhood Chain, with a public alarm that goes off the day quantum computers break ECDSA.</h3>
 
@@ -51,5 +51,5 @@ Live tripwire status: [clavys.org/api/qday](https://clavys.org/api/qday)
 
 | | Raw link |
 |---|---|
-| <img src="logo/clavys-logo.png" width="72"> | `https://raw.githubusercontent.com/clavys-dev/clavys-dev/main/logo/clavys-logo.png` (512×512) |
-| <img src="logo/clavys-mark.png" width="72"> | `https://raw.githubusercontent.com/clavys-dev/clavys-dev/main/logo/clavys-mark.png` (512×512, transparent) |
+| <img src="logo/clavys-logo.png" width="72"> | `https://raw.githubusercontent.com/clavys-dev/clavys-dev/main/logo/clavys-logo.png` (1024×1024) |
+| <img src="logo/clavys-coin.png" width="72"> | `https://raw.githubusercontent.com/clavys-dev/clavys-dev/main/logo/clavys-coin.png` (1024×1024, transparent) |
