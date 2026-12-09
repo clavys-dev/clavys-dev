@@ -51,5 +51,4 @@ Live tripwire status: [clavys.org/api/qday](https://clavys.org/api/qday)
 
 | | Raw link |
 |---|---|
-| <img src="logo/clavys-logo.png" width="72"> | `https://raw.githubusercontent.com/clavys-dev/clavys-dev/main/logo/clavys-logo.png` (1024×1024) |
 | <img src="logo/clavys-coin.png" width="72"> | `https://raw.githubusercontent.com/clavys-dev/clavys-dev/main/logo/clavys-coin.png` (1024×1024, transparent) |
